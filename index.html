@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let a = ["Pakistan", "India", "Bangladesh", "Afghanistan", "China"];
+        document.write(a);
+
+
+        document.write("<br>");
+
+
+        let b = [1, 2, 3, 4, 5, 6, 7, 8, 9, 0];
+        document.write(b[0] + ",");
+        document.write(b[9]);
+
+        document.write("<br>");
+
+        let c = ["Apple", "Mango", "Banana"];
+        c.push("Orange");
+        document.write(c);
+
+        document.write("<br>");
+
+        let d = ["Ali", "Ahmed", "Ayesha", "Hasnain"];
+        d.pop();
+        document.write(d);
+
+        document.write("<br>");
+
+        let e = ["Sukkur", "Karachi", "Lahore"];
+        e.unshift("Islamabad");
+        document.write(e);
+
+        document.write("<br>");
+
+
+        let f = [12, 67, 45, 89, 34];
+        let greaterThan50 = f.filter(function (num) {
+            return num > 50;
+        });
+        document.write(greaterThan50);
+
+        document.write("<br>");
+
+        let g = [5, 20, 30];
+        let newNumbers = g.map(function (num) {
+            return num + 10;
+        });
+        document.write(newNumbers);
+
+        document.write("<br>");
+
+        let h = ["Ali", "Ahmed", "Sara"];
+        let i = ["Zain", "Hina", "Usman"];
+        let combinedNames = h.concat(i);
+        document.write(combinedNames);
+
+        document.write("<br>");
+
+        let products = ["Laptop", "Mobile", "Headphones", "Keyboard", "Mouse"];
+        let searchProduct = "Mobile";
+        let productExists = products.includes(searchProduct);
+        document.write(productExists);
+
+        document.write("<br>");
+
+        let values = [100, 200, 300];
+        let [firstValue, secondValue] = values;
+        document.write(firstValue);
+        document.write("<br>");
+        document.write(secondValue);
+
+        document.write("<br>");
+
+        let j = {
+            name: "Ali",
+            age: 20,
+            course: "Computer Science"
+        };
+        document.write(JSON.stringify(j));
+
+        document.write("<br>");
+
+        let k = {
+            name: "Ali",
+            age: 20,
+            course: "Computer Science"
+        };
+        document.write(k["age"]);
+
+        document.write("<br>");
+
+        let book = {
+            title: "JavaScript Basics",
+            author: "John Smith",
+            price: 500
+        };
+        book.price = 650;
+        document.write(book.price);
+
+        document.write("<br>");
+
+        let employee = {
+            name: "Ahmed",
+            age: 28,
+            position: "Web Developer"
+        };
+        employee.department = "IT";
+        document.write(JSON.stringify(employee));
+
+        document.write("<br>");
+
+        let person = {
+            name: "Ali",
+            age: 25,
+            city: "Lahore"
+        };
+        delete person.city;
+        document.write(JSON.stringify(person));
+
+
+    </script>
+</body>
+
+</html>
